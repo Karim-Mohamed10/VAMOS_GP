@@ -16,7 +16,7 @@
 
 </div>
 
-> [!NOTE]
+> [!WARNING]
 > **Public Showcase — Protected Source Code:** This repository contains the public overview, architecture, and visual results for **VAMOS**. The source code and trained model weights are kept private. For more information, a technical walkthrough, or permission to view the source code, please contact **[karim.moh.sayed@gmail.com](mailto:karim.moh.sayed@gmail.com)**.
 
 ---
